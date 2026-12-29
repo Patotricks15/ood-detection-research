@@ -1,0 +1,24 @@
+{
+  "in_distribution": "CIFAR-10",
+  "out_of_distribution": "SVHN cropped digits",
+  "validation_id": 600,
+  "test_id": 800,
+  "test_ood": 800,
+  "scores": {
+    "max_softmax": {
+      "auroc": 0.5677828125,
+      "aupr_id": 0.5635430200866283,
+      "threshold_validation_5pct": 0.15389645099639893,
+      "test_id_accept_rate": 0.93,
+      "test_ood_accept_rate": 0.8575
+    },
+    "negative_energy": {
+      "auroc": 0.5700781250000001,
+      "aupr_id": 0.5931721444088403,
+      "threshold_validation_5pct": 2.2530360221862793,
+      "test_id_accept_rate": 0.94875,
+      "test_ood_accept_rate": 0.95625
+    }
+  },
+  "notes": "Threshold set only from ID validation; ID and OOD are sampled equally for AUPR."
+}
